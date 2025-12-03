@@ -1,0 +1,207 @@
+2025-12-03T12:01:53.329+05:30  INFO 27288 --- [iplschedule] [main] c.m.i.IplscheduleApplicationTests        : Starting IplscheduleApplicationTests using Java 21.0.7 with PID 27288 (started by Praveen in C:\Users\Praveen\Desktop\iplschedule\iplschedule)
+2025-12-03T12:01:53.331+05:30  INFO 27288 --- [iplschedule] [main] c.m.i.IplscheduleApplicationTests        : No active profile set, falling back to 1 default profile: "default"
+2025-12-03T12:01:54.092+05:30  INFO 27288 --- [iplschedule] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable tools capabilities, notification: true
+2025-12-03T12:01:54.095+05:30  INFO 27288 --- [iplschedule] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable resources capabilities, notification: true
+2025-12-03T12:01:54.098+05:30  INFO 27288 --- [iplschedule] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable prompts capabilities, notification: true
+2025-12-03T12:01:54.099+05:30  INFO 27288 --- [iplschedule] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable completions capabilities
+2025-12-03T12:01:54.251+05:30  INFO 27288 --- [iplschedule] [main] c.m.i.IplscheduleApplicationTests        : Started IplscheduleApplicationTests in 1.258 seconds (process running for 2.409)
+2025-12-03T12:07:24.327+05:30  INFO 24568 --- [iplschedule] [main] c.m.i.IplscheduleApplicationTests        : Starting IplscheduleApplicationTests using Java 21.0.7 with PID 24568 (started by Praveen in C:\Users\Praveen\Desktop\iplschedule\iplschedule)
+2025-12-03T12:07:24.328+05:30  INFO 24568 --- [iplschedule] [main] c.m.i.IplscheduleApplicationTests        : No active profile set, falling back to 1 default profile: "default"
+2025-12-03T12:07:25.108+05:30  INFO 24568 --- [iplschedule] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable tools capabilities, notification: true
+2025-12-03T12:07:25.172+05:30  INFO 24568 --- [iplschedule] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Registered tools: 6
+2025-12-03T12:07:25.173+05:30  INFO 24568 --- [iplschedule] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable resources capabilities, notification: true
+2025-12-03T12:07:25.173+05:30  INFO 24568 --- [iplschedule] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable prompts capabilities, notification: true
+2025-12-03T12:07:25.174+05:30  INFO 24568 --- [iplschedule] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable completions capabilities
+2025-12-03T12:07:25.293+05:30  INFO 24568 --- [iplschedule] [main] c.m.i.IplscheduleApplicationTests        : Started IplscheduleApplicationTests in 1.316 seconds (process running for 2.314)
+2025-12-03T12:15:59.133+05:30  INFO 32348 --- [iplschedule] [main] c.m.i.IplscheduleApplicationTests        : Starting IplscheduleApplicationTests using Java 21.0.7 with PID 32348 (started by Praveen in C:\Users\Praveen\Desktop\iplschedule\iplschedule)
+2025-12-03T12:15:59.135+05:30  INFO 32348 --- [iplschedule] [main] c.m.i.IplscheduleApplicationTests        : No active profile set, falling back to 1 default profile: "default"
+2025-12-03T12:15:59.960+05:30  INFO 32348 --- [iplschedule] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable tools capabilities, notification: true
+2025-12-03T12:16:00.032+05:30  INFO 32348 --- [iplschedule] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Registered tools: 6
+2025-12-03T12:16:00.032+05:30  INFO 32348 --- [iplschedule] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable resources capabilities, notification: true
+2025-12-03T12:16:00.033+05:30  INFO 32348 --- [iplschedule] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable prompts capabilities, notification: true
+2025-12-03T12:16:00.033+05:30  INFO 32348 --- [iplschedule] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable completions capabilities
+2025-12-03T12:16:00.187+05:30  INFO 32348 --- [iplschedule] [main] c.m.i.IplscheduleApplicationTests        : Started IplscheduleApplicationTests in 1.363 seconds (process running for 2.336)
+2025-12-03T12:17:31.058+05:30  INFO 31936 --- [iplschedule] [main] c.m.iplschedule.IplscheduleApplication   : Starting IplscheduleApplication using Java 21.0.7 with PID 31936 (C:\Users\Praveen\Desktop\iplschedule\iplschedule\target\classes started by Praveen in C:\Users\Praveen\Desktop\iplschedule\iplschedule)
+2025-12-03T12:17:31.060+05:30  INFO 31936 --- [iplschedule] [main] c.m.iplschedule.IplscheduleApplication   : No active profile set, falling back to 1 default profile: "default"
+2025-12-03T12:17:31.617+05:30  INFO 31936 --- [iplschedule] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable tools capabilities, notification: true
+2025-12-03T12:17:31.669+05:30  INFO 31936 --- [iplschedule] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Registered tools: 6
+2025-12-03T12:17:31.669+05:30  INFO 31936 --- [iplschedule] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable resources capabilities, notification: true
+2025-12-03T12:17:31.670+05:30  INFO 31936 --- [iplschedule] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable prompts capabilities, notification: true
+2025-12-03T12:17:31.670+05:30  INFO 31936 --- [iplschedule] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable completions capabilities
+2025-12-03T12:17:31.730+05:30  INFO 31936 --- [iplschedule] [main] c.m.iplschedule.IplscheduleApplication   : Started IplscheduleApplication in 1.0 seconds (process running for 1.268)
+2025-12-03T12:18:47.538+05:30  INFO 22584 --- [iplschedule] [main] c.m.i.IplscheduleApplicationTests        : Starting IplscheduleApplicationTests using Java 21.0.7 with PID 22584 (started by Praveen in C:\Users\Praveen\Desktop\iplschedule\iplschedule)
+2025-12-03T12:18:47.541+05:30  INFO 22584 --- [iplschedule] [main] c.m.i.IplscheduleApplicationTests        : No active profile set, falling back to 1 default profile: "default"
+2025-12-03T12:18:48.356+05:30  INFO 22584 --- [iplschedule] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable tools capabilities, notification: true
+2025-12-03T12:18:48.421+05:30  INFO 22584 --- [iplschedule] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Registered tools: 6
+2025-12-03T12:18:48.421+05:30  INFO 22584 --- [iplschedule] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable resources capabilities, notification: true
+2025-12-03T12:18:48.422+05:30  INFO 22584 --- [iplschedule] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable prompts capabilities, notification: true
+2025-12-03T12:18:48.422+05:30  INFO 22584 --- [iplschedule] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable completions capabilities
+2025-12-03T12:18:48.545+05:30  INFO 22584 --- [iplschedule] [main] c.m.i.IplscheduleApplicationTests        : Started IplscheduleApplicationTests in 1.367 seconds (process running for 2.367)
+2025-12-03T12:18:59.502+05:30  INFO 31152 --- [iplschedule] [main] c.m.iplschedule.IplscheduleApplication   : Starting IplscheduleApplication using Java 21.0.7 with PID 31152 (C:\Users\Praveen\Desktop\iplschedule\iplschedule\target\classes started by Praveen in C:\Users\Praveen\Desktop\iplschedule\iplschedule)
+2025-12-03T12:18:59.504+05:30  INFO 31152 --- [iplschedule] [main] c.m.iplschedule.IplscheduleApplication   : No active profile set, falling back to 1 default profile: "default"
+2025-12-03T12:19:00.081+05:30  INFO 31152 --- [iplschedule] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable tools capabilities, notification: true
+2025-12-03T12:19:00.128+05:30  INFO 31152 --- [iplschedule] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Registered tools: 6
+2025-12-03T12:19:00.129+05:30  INFO 31152 --- [iplschedule] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable resources capabilities, notification: true
+2025-12-03T12:19:00.129+05:30  INFO 31152 --- [iplschedule] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable prompts capabilities, notification: true
+2025-12-03T12:19:00.130+05:30  INFO 31152 --- [iplschedule] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable completions capabilities
+2025-12-03T12:19:00.192+05:30  INFO 31152 --- [iplschedule] [main] c.m.iplschedule.IplscheduleApplication   : Started IplscheduleApplication in 1.036 seconds (process running for 1.295)
+2025-12-03T12:20:05.421+05:30  INFO 29360 --- [iplschedule] [main] c.m.i.IplscheduleApplicationTests        : Starting IplscheduleApplicationTests using Java 21.0.7 with PID 29360 (started by Praveen in C:\Users\Praveen\Desktop\iplschedule\iplschedule)
+2025-12-03T12:20:05.421+05:30  INFO 29360 --- [iplschedule] [main] c.m.i.IplscheduleApplicationTests        : No active profile set, falling back to 1 default profile: "default"
+2025-12-03T12:20:06.495+05:30  INFO 29360 --- [iplschedule] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable tools capabilities, notification: true
+2025-12-03T12:20:06.584+05:30  INFO 29360 --- [iplschedule] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Registered tools: 6
+2025-12-03T12:20:06.584+05:30  INFO 29360 --- [iplschedule] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable resources capabilities, notification: true
+2025-12-03T12:20:06.584+05:30  INFO 29360 --- [iplschedule] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable prompts capabilities, notification: true
+2025-12-03T12:20:06.589+05:30  INFO 29360 --- [iplschedule] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable completions capabilities
+2025-12-03T12:20:06.731+05:30  INFO 29360 --- [iplschedule] [main] c.m.i.IplscheduleApplicationTests        : Started IplscheduleApplicationTests in 1.692 seconds (process running for 2.924)
+2025-12-03T12:20:20.579+05:30  INFO 9212 --- [iplschedule] [main] c.m.iplschedule.IplscheduleApplication   : Starting IplscheduleApplication using Java 21.0.7 with PID 9212 (C:\Users\Praveen\Desktop\iplschedule\iplschedule\target\classes started by Praveen in C:\Users\Praveen\Desktop\iplschedule\iplschedule)
+2025-12-03T12:20:20.584+05:30  INFO 9212 --- [iplschedule] [main] c.m.iplschedule.IplscheduleApplication   : No active profile set, falling back to 1 default profile: "default"
+2025-12-03T12:20:21.157+05:30  INFO 9212 --- [iplschedule] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable tools capabilities, notification: true
+2025-12-03T12:20:21.215+05:30  INFO 9212 --- [iplschedule] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Registered tools: 6
+2025-12-03T12:20:21.218+05:30  INFO 9212 --- [iplschedule] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable resources capabilities, notification: true
+2025-12-03T12:20:21.218+05:30  INFO 9212 --- [iplschedule] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable prompts capabilities, notification: true
+2025-12-03T12:20:21.218+05:30  INFO 9212 --- [iplschedule] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable completions capabilities
+2025-12-03T12:20:21.285+05:30  INFO 9212 --- [iplschedule] [main] c.m.iplschedule.IplscheduleApplication   : Started IplscheduleApplication in 1.072 seconds (process running for 1.362)
+2025-12-03T12:24:57.087+05:30  INFO 31516 --- [iplschedule] [main] c.m.i.IplscheduleApplicationTests        : Starting IplscheduleApplicationTests using Java 21.0.7 with PID 31516 (started by Praveen in C:\Users\Praveen\Desktop\iplschedule\iplschedule)
+2025-12-03T12:24:57.087+05:30  INFO 31516 --- [iplschedule] [main] c.m.i.IplscheduleApplicationTests        : No active profile set, falling back to 1 default profile: "default"
+2025-12-03T12:24:58.403+05:30  INFO 31516 --- [iplschedule] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable tools capabilities, notification: true
+2025-12-03T12:24:58.451+05:30  INFO 31516 --- [iplschedule] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Registered tools: 6
+2025-12-03T12:24:58.451+05:30  INFO 31516 --- [iplschedule] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable resources capabilities, notification: true
+2025-12-03T12:24:58.451+05:30  INFO 31516 --- [iplschedule] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable prompts capabilities, notification: true
+2025-12-03T12:24:58.451+05:30  INFO 31516 --- [iplschedule] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable completions capabilities
+2025-12-03T12:24:58.514+05:30  INFO 31516 --- [iplschedule] [main] c.m.i.IplscheduleApplicationTests        : Started IplscheduleApplicationTests in 1.693 seconds (process running for 2.728)
+2025-12-03T12:25:19.630+05:30  INFO 6008 --- [iplschedule] [main] c.m.iplschedule.IplscheduleApplication   : Starting IplscheduleApplication using Java 21.0.7 with PID 6008 (C:\Users\Praveen\Desktop\iplschedule\iplschedule\target\classes started by Praveen in C:\Users\Praveen\Desktop\iplschedule\iplschedule)
+2025-12-03T12:25:19.632+05:30  INFO 6008 --- [iplschedule] [main] c.m.iplschedule.IplscheduleApplication   : No active profile set, falling back to 1 default profile: "default"
+2025-12-03T12:25:20.315+05:30  INFO 6008 --- [iplschedule] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2025-12-03T12:25:20.334+05:30  INFO 6008 --- [iplschedule] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-12-03T12:25:20.334+05:30  INFO 6008 --- [iplschedule] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.49]
+2025-12-03T12:25:20.378+05:30  INFO 6008 --- [iplschedule] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-12-03T12:25:20.378+05:30  INFO 6008 --- [iplschedule] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 707 ms
+2025-12-03T12:25:20.743+05:30  INFO 6008 --- [iplschedule] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable tools capabilities, notification: true
+2025-12-03T12:25:20.800+05:30  INFO 6008 --- [iplschedule] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Registered tools: 6
+2025-12-03T12:25:20.800+05:30  INFO 6008 --- [iplschedule] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable resources capabilities, notification: true
+2025-12-03T12:25:20.800+05:30  INFO 6008 --- [iplschedule] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable prompts capabilities, notification: true
+2025-12-03T12:25:20.800+05:30  INFO 6008 --- [iplschedule] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable completions capabilities
+2025-12-03T12:25:20.863+05:30  INFO 6008 --- [iplschedule] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2025-12-03T12:25:20.863+05:30  INFO 6008 --- [iplschedule] [main] c.m.iplschedule.IplscheduleApplication   : Started IplscheduleApplication in 1.634 seconds (process running for 1.92)
+2025-12-03T12:25:40.666+05:30  INFO 6008 --- [iplschedule] [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-12-03T12:25:40.666+05:30  INFO 6008 --- [iplschedule] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-12-03T12:25:40.666+05:30  INFO 6008 --- [iplschedule] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 0 ms
+2025-12-03T12:25:46.410+05:30  INFO 6008 --- [iplschedule] [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-12-03T12:25:46.425+05:30  INFO 6008 --- [iplschedule] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-12-03T12:27:50.719+05:30  INFO 29140 --- [iplschedule] [main] c.m.i.IplscheduleApplicationTests        : Starting IplscheduleApplicationTests using Java 21.0.7 with PID 29140 (started by Praveen in C:\Users\Praveen\Desktop\iplschedule\iplschedule)
+2025-12-03T12:27:50.730+05:30  INFO 29140 --- [iplschedule] [main] c.m.i.IplscheduleApplicationTests        : No active profile set, falling back to 1 default profile: "default"
+2025-12-03T12:27:52.114+05:30  INFO 29140 --- [iplschedule] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable tools capabilities, notification: true
+2025-12-03T12:27:52.178+05:30  INFO 29140 --- [iplschedule] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Registered tools: 6
+2025-12-03T12:27:52.178+05:30  INFO 29140 --- [iplschedule] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable resources capabilities, notification: true
+2025-12-03T12:27:52.178+05:30  INFO 29140 --- [iplschedule] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable prompts capabilities, notification: true
+2025-12-03T12:27:52.178+05:30  INFO 29140 --- [iplschedule] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable completions capabilities
+2025-12-03T12:27:52.225+05:30  INFO 29140 --- [iplschedule] [main] c.m.i.IplscheduleApplicationTests        : Started IplscheduleApplicationTests in 1.811 seconds (process running for 2.787)
+2025-12-03T12:28:02.785+05:30  INFO 30884 --- [iplschedule] [main] c.m.iplschedule.IplscheduleApplication   : Starting IplscheduleApplication using Java 21.0.7 with PID 30884 (C:\Users\Praveen\Desktop\iplschedule\iplschedule\target\classes started by Praveen in C:\Users\Praveen\Desktop\iplschedule\iplschedule)
+2025-12-03T12:28:02.785+05:30  INFO 30884 --- [iplschedule] [main] c.m.iplschedule.IplscheduleApplication   : No active profile set, falling back to 1 default profile: "default"
+2025-12-03T12:28:03.471+05:30  INFO 30884 --- [iplschedule] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2025-12-03T12:28:03.478+05:30  INFO 30884 --- [iplschedule] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-12-03T12:28:03.478+05:30  INFO 30884 --- [iplschedule] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.49]
+2025-12-03T12:28:03.518+05:30  INFO 30884 --- [iplschedule] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-12-03T12:28:03.518+05:30  INFO 30884 --- [iplschedule] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 694 ms
+2025-12-03T12:28:03.896+05:30  INFO 30884 --- [iplschedule] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable tools capabilities, notification: true
+2025-12-03T12:28:03.936+05:30  INFO 30884 --- [iplschedule] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Registered tools: 6
+2025-12-03T12:28:03.936+05:30  INFO 30884 --- [iplschedule] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable resources capabilities, notification: true
+2025-12-03T12:28:03.936+05:30  INFO 30884 --- [iplschedule] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable prompts capabilities, notification: true
+2025-12-03T12:28:03.936+05:30  INFO 30884 --- [iplschedule] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable completions capabilities
+2025-12-03T12:28:04.006+05:30  INFO 30884 --- [iplschedule] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2025-12-03T12:28:04.010+05:30  INFO 30884 --- [iplschedule] [main] c.m.iplschedule.IplscheduleApplication   : Started IplscheduleApplication in 1.59 seconds (process running for 1.876)
+2025-12-03T12:28:15.944+05:30  INFO 30884 --- [iplschedule] [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-12-03T12:28:15.944+05:30  INFO 30884 --- [iplschedule] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-12-03T12:28:15.944+05:30  INFO 30884 --- [iplschedule] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 0 ms
+2025-12-03T12:28:15.965+05:30  WARN 30884 --- [iplschedule] [http-nio-8080-exec-1] .w.s.m.s.DefaultHandlerExceptionResolver : Resolved [org.springframework.web.HttpRequestMethodNotSupportedException: Request method 'GET' is not supported]
+2025-12-03T12:31:14.220+05:30  INFO 30884 --- [iplschedule] [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-12-03T12:57:54.274+05:30  INFO 23532 --- [iplschedule] [main] c.m.i.IplscheduleApplicationTests        : Starting IplscheduleApplicationTests using Java 21.0.7 with PID 23532 (started by Praveen in C:\Users\Praveen\Desktop\iplschedule\iplschedule)
+2025-12-03T12:57:54.274+05:30  INFO 23532 --- [iplschedule] [main] c.m.i.IplscheduleApplicationTests        : No active profile set, falling back to 1 default profile: "default"
+2025-12-03T12:57:55.704+05:30  INFO 23532 --- [iplschedule] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable tools capabilities, notification: true
+2025-12-03T12:57:55.772+05:30  INFO 23532 --- [iplschedule] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Registered tools: 6
+2025-12-03T12:57:55.772+05:30  INFO 23532 --- [iplschedule] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable resources capabilities, notification: true
+2025-12-03T12:57:55.772+05:30  INFO 23532 --- [iplschedule] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable prompts capabilities, notification: true
+2025-12-03T12:57:55.772+05:30  INFO 23532 --- [iplschedule] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable completions capabilities
+2025-12-03T12:57:55.843+05:30  INFO 23532 --- [iplschedule] [main] c.m.i.IplscheduleApplicationTests        : Started IplscheduleApplicationTests in 1.848 seconds (process running for 2.869)
+2025-12-03T13:08:08.817+05:30  INFO 30932 --- [iplschedule] [main] c.m.i.IplscheduleApplicationTests        : Starting IplscheduleApplicationTests using Java 21.0.7 with PID 30932 (started by Praveen in C:\Users\Praveen\Desktop\iplschedule\iplschedule)
+2025-12-03T13:08:08.818+05:30  INFO 30932 --- [iplschedule] [main] c.m.i.IplscheduleApplicationTests        : No active profile set, falling back to 1 default profile: "default"
+2025-12-03T13:08:10.214+05:30  INFO 30932 --- [iplschedule] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable tools capabilities, notification: true
+2025-12-03T13:08:10.285+05:30  INFO 30932 --- [iplschedule] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Registered tools: 6
+2025-12-03T13:08:10.286+05:30  INFO 30932 --- [iplschedule] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable resources capabilities, notification: true
+2025-12-03T13:08:10.287+05:30  INFO 30932 --- [iplschedule] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable prompts capabilities, notification: true
+2025-12-03T13:08:10.288+05:30  INFO 30932 --- [iplschedule] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable completions capabilities
+2025-12-03T13:08:10.354+05:30  INFO 30932 --- [iplschedule] [main] c.m.i.IplscheduleApplicationTests        : Started IplscheduleApplicationTests in 1.838 seconds (process running for 2.853)
+2025-12-03T13:08:26.076+05:30  INFO 27528 --- [iplschedule] [main] c.m.iplschedule.IplscheduleApplication   : Starting IplscheduleApplication using Java 21.0.7 with PID 27528 (C:\Users\Praveen\Desktop\iplschedule\iplschedule\target\classes started by Praveen in C:\Users\Praveen\Desktop\iplschedule\iplschedule)
+2025-12-03T13:08:26.078+05:30  INFO 27528 --- [iplschedule] [main] c.m.iplschedule.IplscheduleApplication   : No active profile set, falling back to 1 default profile: "default"
+2025-12-03T13:08:26.897+05:30  INFO 27528 --- [iplschedule] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2025-12-03T13:08:26.913+05:30  INFO 27528 --- [iplschedule] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-12-03T13:08:26.913+05:30  INFO 27528 --- [iplschedule] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.49]
+2025-12-03T13:08:26.960+05:30  INFO 27528 --- [iplschedule] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-12-03T13:08:26.960+05:30  INFO 27528 --- [iplschedule] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 839 ms
+2025-12-03T13:08:27.374+05:30  INFO 27528 --- [iplschedule] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable tools capabilities, notification: true
+2025-12-03T13:08:27.424+05:30  INFO 27528 --- [iplschedule] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Registered tools: 6
+2025-12-03T13:08:27.424+05:30  INFO 27528 --- [iplschedule] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable resources capabilities, notification: true
+2025-12-03T13:08:27.424+05:30  INFO 27528 --- [iplschedule] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable prompts capabilities, notification: true
+2025-12-03T13:08:27.424+05:30  INFO 27528 --- [iplschedule] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable completions capabilities
+2025-12-03T13:08:27.501+05:30  INFO 27528 --- [iplschedule] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2025-12-03T13:08:27.501+05:30  INFO 27528 --- [iplschedule] [main] c.m.iplschedule.IplscheduleApplication   : Started IplscheduleApplication in 1.845 seconds (process running for 2.157)
+2025-12-03T13:08:49.648+05:30  INFO 27528 --- [iplschedule] [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-12-03T13:08:49.648+05:30  INFO 27528 --- [iplschedule] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-12-03T13:08:49.648+05:30  INFO 27528 --- [iplschedule] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 0 ms
+2025-12-03T13:08:49.676+05:30  WARN 27528 --- [iplschedule] [http-nio-8080-exec-1] .w.s.m.s.DefaultHandlerExceptionResolver : Resolved [org.springframework.web.HttpRequestMethodNotSupportedException: Request method 'GET' is not supported]
+2025-12-03T13:08:58.599+05:30  INFO 27528 --- [iplschedule] [http-nio-8080-exec-4] i.m.server.McpAsyncServer                : Client initialize request - Protocol: 2025-06-18, Capabilities: ClientCapabilities[experimental=null, roots=RootCapabilities[listChanged=true], sampling=Sampling[]], Info: Implementation[name=inspector-client, version=0.17.2]
+2025-12-03T13:08:58.603+05:30  WARN 27528 --- [iplschedule] [http-nio-8080-exec-4] i.m.server.McpAsyncServer                : Client requested unsupported protocol version: 2025-06-18, so the server will suggest the 2024-11-05 version instead
+2025-12-03T13:12:45.488+05:30  INFO 27528 --- [iplschedule] [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-12-03T13:13:08.528+05:30  INFO 16116 --- [iplschedule] [main] c.m.i.IplscheduleApplicationTests        : Starting IplscheduleApplicationTests using Java 21.0.7 with PID 16116 (started by Praveen in C:\Users\Praveen\Desktop\iplschedule\iplschedule)
+2025-12-03T13:13:08.528+05:30  INFO 16116 --- [iplschedule] [main] c.m.i.IplscheduleApplicationTests        : No active profile set, falling back to 1 default profile: "default"
+2025-12-03T13:13:09.947+05:30  INFO 16116 --- [iplschedule] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable tools capabilities, notification: true
+2025-12-03T13:13:09.994+05:30  INFO 16116 --- [iplschedule] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Registered tools: 6
+2025-12-03T13:13:09.994+05:30  INFO 16116 --- [iplschedule] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable resources capabilities, notification: true
+2025-12-03T13:13:09.994+05:30  INFO 16116 --- [iplschedule] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable prompts capabilities, notification: true
+2025-12-03T13:13:09.994+05:30  INFO 16116 --- [iplschedule] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable completions capabilities
+2025-12-03T13:13:10.050+05:30  INFO 16116 --- [iplschedule] [main] c.m.i.IplscheduleApplicationTests        : Started IplscheduleApplicationTests in 1.82 seconds (process running for 2.883)
+2025-12-03T13:13:20.877+05:30  INFO 17136 --- [iplschedule] [main] c.m.iplschedule.IplscheduleApplication   : Starting IplscheduleApplication using Java 21.0.7 with PID 17136 (C:\Users\Praveen\Desktop\iplschedule\iplschedule\target\classes started by Praveen in C:\Users\Praveen\Desktop\iplschedule\iplschedule)
+2025-12-03T13:13:20.877+05:30  INFO 17136 --- [iplschedule] [main] c.m.iplschedule.IplscheduleApplication   : No active profile set, falling back to 1 default profile: "default"
+2025-12-03T13:13:21.632+05:30  INFO 17136 --- [iplschedule] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2025-12-03T13:13:21.638+05:30  INFO 17136 --- [iplschedule] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-12-03T13:13:21.638+05:30  INFO 17136 --- [iplschedule] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.49]
+2025-12-03T13:13:21.702+05:30  INFO 17136 --- [iplschedule] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-12-03T13:13:21.702+05:30  INFO 17136 --- [iplschedule] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 775 ms
+2025-12-03T13:13:22.098+05:30  INFO 17136 --- [iplschedule] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable tools capabilities, notification: true
+2025-12-03T13:13:22.149+05:30  INFO 17136 --- [iplschedule] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Registered tools: 6
+2025-12-03T13:13:22.149+05:30  INFO 17136 --- [iplschedule] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable resources capabilities, notification: true
+2025-12-03T13:13:22.151+05:30  INFO 17136 --- [iplschedule] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable prompts capabilities, notification: true
+2025-12-03T13:13:22.151+05:30  INFO 17136 --- [iplschedule] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable completions capabilities
+2025-12-03T13:13:22.219+05:30  INFO 17136 --- [iplschedule] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2025-12-03T13:13:22.235+05:30  INFO 17136 --- [iplschedule] [main] c.m.iplschedule.IplscheduleApplication   : Started IplscheduleApplication in 1.749 seconds (process running for 2.004)
+2025-12-03T13:13:24.370+05:30  INFO 17136 --- [iplschedule] [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-12-03T13:13:24.370+05:30  INFO 17136 --- [iplschedule] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-12-03T13:13:59.653+05:30  INFO 24976 --- [iplschedule] [main] c.m.i.IplscheduleApplicationTests        : Starting IplscheduleApplicationTests using Java 21.0.7 with PID 24976 (started by Praveen in C:\Users\Praveen\Desktop\iplschedule\iplschedule)
+2025-12-03T13:13:59.653+05:30  INFO 24976 --- [iplschedule] [main] c.m.i.IplscheduleApplicationTests        : No active profile set, falling back to 1 default profile: "default"
+2025-12-03T13:14:01.134+05:30  INFO 24976 --- [iplschedule] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable tools capabilities, notification: true
+2025-12-03T13:14:01.185+05:30  INFO 24976 --- [iplschedule] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Registered tools: 6
+2025-12-03T13:14:01.185+05:30  INFO 24976 --- [iplschedule] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable resources capabilities, notification: true
+2025-12-03T13:14:01.185+05:30  INFO 24976 --- [iplschedule] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable prompts capabilities, notification: true
+2025-12-03T13:14:01.185+05:30  INFO 24976 --- [iplschedule] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable completions capabilities
+2025-12-03T13:14:01.247+05:30  INFO 24976 --- [iplschedule] [main] c.m.i.IplscheduleApplicationTests        : Started IplscheduleApplicationTests in 1.897 seconds (process running for 2.959)
+2025-12-03T13:14:14.343+05:30  INFO 34036 --- [iplschedule] [main] c.m.iplschedule.IplscheduleApplication   : Starting IplscheduleApplication using Java 21.0.7 with PID 34036 (C:\Users\Praveen\Desktop\iplschedule\iplschedule\target\classes started by Praveen in C:\Users\Praveen\Desktop\iplschedule\iplschedule)
+2025-12-03T13:14:14.343+05:30  INFO 34036 --- [iplschedule] [main] c.m.iplschedule.IplscheduleApplication   : No active profile set, falling back to 1 default profile: "default"
+2025-12-03T13:14:15.194+05:30  INFO 34036 --- [iplschedule] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2025-12-03T13:14:15.210+05:30  INFO 34036 --- [iplschedule] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-12-03T13:14:15.210+05:30  INFO 34036 --- [iplschedule] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.49]
+2025-12-03T13:14:15.262+05:30  INFO 34036 --- [iplschedule] [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-12-03T13:14:15.262+05:30  INFO 34036 --- [iplschedule] [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 886 ms
+2025-12-03T13:14:15.671+05:30  INFO 34036 --- [iplschedule] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable tools capabilities, notification: true
+2025-12-03T13:14:15.725+05:30  INFO 34036 --- [iplschedule] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Registered tools: 6
+2025-12-03T13:14:15.726+05:30  INFO 34036 --- [iplschedule] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable resources capabilities, notification: true
+2025-12-03T13:14:15.726+05:30  INFO 34036 --- [iplschedule] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable prompts capabilities, notification: true
+2025-12-03T13:14:15.727+05:30  INFO 34036 --- [iplschedule] [main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable completions capabilities
+2025-12-03T13:14:15.789+05:30  INFO 34036 --- [iplschedule] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2025-12-03T13:14:15.796+05:30  INFO 34036 --- [iplschedule] [main] c.m.iplschedule.IplscheduleApplication   : Started IplscheduleApplication in 1.828 seconds (process running for 2.111)
+2025-12-03T13:14:27.465+05:30  INFO 34036 --- [iplschedule] [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-12-03T13:14:27.470+05:30  INFO 34036 --- [iplschedule] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-12-03T13:14:27.470+05:30  INFO 34036 --- [iplschedule] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 0 ms
+2025-12-03T13:14:27.577+05:30  INFO 34036 --- [iplschedule] [http-nio-8080-exec-2] i.m.server.McpAsyncServer                : Client initialize request - Protocol: 2025-06-18, Capabilities: ClientCapabilities[experimental=null, roots=RootCapabilities[listChanged=true], sampling=Sampling[]], Info: Implementation[name=inspector-client, version=0.17.2]
+2025-12-03T13:14:27.585+05:30  WARN 34036 --- [iplschedule] [http-nio-8080-exec-2] i.m.server.McpAsyncServer                : Client requested unsupported protocol version: 2025-06-18, so the server will suggest the 2024-11-05 version instead
+2025-12-03T13:26:33.042+05:30  INFO 34036 --- [iplschedule] [http-nio-8080-exec-9] i.m.server.McpAsyncServer                : Client initialize request - Protocol: 2025-06-18, Capabilities: ClientCapabilities[experimental=null, roots=RootCapabilities[listChanged=true], sampling=Sampling[]], Info: Implementation[name=inspector-client, version=0.17.2]
+2025-12-03T13:26:33.042+05:30  WARN 34036 --- [iplschedule] [http-nio-8080-exec-9] i.m.server.McpAsyncServer                : Client requested unsupported protocol version: 2025-06-18, so the server will suggest the 2024-11-05 version instead
